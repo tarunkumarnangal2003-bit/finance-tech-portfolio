@@ -123,7 +123,7 @@ Folder `projects/market-monitoring/`, package `mktmon`, same pattern as P1 (stdl
 Feed simulator plus real public data (Bank of Canada Valet API), validation rules, gap and stale-price
 detection, incident log with root-cause taxonomy, SLA metrics (MTTD, MTTR), runbook docs.
 
-**Phase 3 — P6 Data Engineering**
+**Phase 3 — P6 Data Engineering** — **done 2026-12-17** (live, refreshed every weekday)
 Licensed public sources only (Bank of Canada, FRED, SEC EDGAR). ETL to DuckDB/Postgres, schema
 validation, idempotent loads, logging, data-quality reports, scheduled GitHub Actions refresh.
 

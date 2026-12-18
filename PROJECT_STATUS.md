@@ -2,6 +2,17 @@
 
 Newest first. Each entry: what changed, what was verified, what's next.
 
+## 2026-12-17 — Phase 3: Financial Data Engineering Pipeline (Project 3) live
+
+- Built `projects/financial-data-engineering` (`findata`): Bank of Canada Valet API → validation → idempotent SQL upsert
+  in one transaction → range, duplicate, freshness, gap and jump checks → website JSON only if there are no FAIL results. 14 offline tests.
+- `data-refresh.yml`: weekdays 22:17 UTC, commits refreshed data and redeploys Pages. First live run: 3,005 rows,
+  0 rejected, 0 FAIL, 0 WARN (as of 2026-12-18).
+- Website: `/projects/data-engineering/` with new `LineChart` component; Bank of Canada attribution, non-endorsement
+  and indicative-FX notes shown. Verified live in Chrome.
+- Note: commits pushed by the data bot do not trigger CI (GitHub token rule); the Pages build still type-checks and builds the site.
+- Next: Project 4 — Equity research (public filings, valuation model).
+
 ## 2026-12-17 (late) — Publication approved by Tarun
 
 - Pre-publication checks passed (full-history scan: no keys, phone or address; claims reviewed).
