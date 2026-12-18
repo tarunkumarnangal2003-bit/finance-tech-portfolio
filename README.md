@@ -15,7 +15,7 @@ to find, explain and fix the breaks.
 |---|---|---|---|
 | 1 | [Trade Operations & Reconciliation Engine](projects/capital-markets-operations/) | **Built** · 61 tests | trade lifecycle, T+1 settlement, matching, breaks, SQL reporting, audit log |
 | 2 | [Market Data Monitoring & Incident Analytics](projects/market-monitoring/) | **Built** · 18 tests | feed monitoring, data validation, incident root cause, MTTD/MTTR |
-| 3 | Financial Data Engineering Pipeline | Planned | ETL from licensed public APIs, validation, scheduled loads |
+| 3 | [Financial Data Engineering Pipeline](projects/financial-data-engineering/) | **Built** · 14 tests · live daily | Bank of Canada API, ETL, idempotent SQL loads, data-quality gates, scheduled refresh |
 | 4 | Equity Research & Valuation | Planned | statements, forecasting, WACC, DCF, comparables, written thesis |
 | 5 | Pension Portfolio Analytics | Planned | allocation, attribution, drawdown, duration, liabilities |
 | 6 | Quantitative Research Engine | Planned | bias-controlled backtesting, costs, out-of-sample testing |

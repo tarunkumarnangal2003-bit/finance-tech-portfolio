@@ -47,6 +47,20 @@ jobs:
           python -m mktmon export /tmp/mon.json
           python -c "import json; a=json.load(open('/tmp/mon.json')); b=json.load(open('../../apps/portfolio-website/data/market-monitoring-run.json')); assert a==b, 'Re-run python -m mktmon export'"
 
+  project-3-tests:
+    name: Project 3 — data pipeline tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/financial-data-engineering
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+
   website-build:
     name: Website — type check and static build
     runs-on: ubuntu-latest

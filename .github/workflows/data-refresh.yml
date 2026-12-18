@@ -1,0 +1,43 @@
+name: Refresh Bank of Canada data
+
+# Weekdays after the Bank of Canada publishes (~16:30 ET). One request per run keeps
+# well inside the Valet API's fair-use limits.
+on:
+  schedule:
+    - cron: "17 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/financial-data-engineering
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      # Exits non-zero if any data-quality check FAILS, so bad data is never published.
+      - run: python -m findata run --db /tmp/findata.db --years 2 --export ../../apps/portfolio-website/data/financial-data-run.json
+      - name: Commit refreshed data
+        working-directory: .
+        run: |
+          git config user.name "data-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/portfolio-website/data/financial-data-run.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Refresh Bank of Canada data ($(date -u +%F))"
+          git push
+          if [ "${GITHUB_REF_NAME}" = "main" ]; then gh workflow run pages.yml --ref main; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
