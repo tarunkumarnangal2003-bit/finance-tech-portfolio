@@ -12,7 +12,7 @@ Newest first. Each entry: what changed, what was verified, what's next.
 - Website: case-study page `/projects/market-monitoring/`, project marked Built, new skill row. Type-checked,
   rendered and screenshotted at 1280px and 390px.
 - CI: new Project 2 job (tests + export freshness).
-- Next: Phase 3, the Financial Data Engineering pipeline (see master plan). Résumé page/PDF without phone or address.
+- Next: Phase 3, the Financial Data Engineering pipeline (see master plan). 
 
 ## 2026-12-17 (later) — Repo renamed, profile details updated
 

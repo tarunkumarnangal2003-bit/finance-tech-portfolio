@@ -12,6 +12,6 @@ export const site = {
   // Public contact email. Consider a dedicated address for job searching.
   email: "",
   // Put the PDF in public/ (e.g. public/Tarun-Kumar-Resume.pdf) and set "/Tarun-Kumar-Resume.pdf".
-  resumePath: "",
+  resumePath: "/Tarun-Kumar-Resume.pdf",
   repoUrl: "https://github.com/tarunkumarnangal2003-bit/finance-tech-portfolio",
 };
