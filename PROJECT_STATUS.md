@@ -6,9 +6,10 @@ Newest first. Each entry: what changed, what was verified, what's next.
 
 - Pre-publication checks passed (full-history scan: no keys, phone or address; claims reviewed).
 - `main` now contains Phases 1–2 + résumé. GitHub Pages deploy workflow added (`.github/workflows/pages.yml`).
-- Repo → public: **waiting on GitHub's emailed verification code** (Tarun enters it in the browser).
-- Then: Settings → Pages → Source = GitHub Actions, and re-run "Deploy website to GitHub Pages".
-  Live URL will be https://tarunkumarnangal2003-bit.github.io/finance-tech-portfolio/
+- Repo is **public** (Tarun verified GitHub's emailed code). Pages source = GitHub Actions.
+- **Live:** https://tarunkumarnangal2003-bit.github.io/finance-tech-portfolio/. All 12 pages and the
+  résumé PDF return 200 (checked in browser). Every push to `main` redeploys automatically.
+- Next: Phase 3, the Financial Data Engineering pipeline.
 
 ## 2026-12-17 (night) — Phase 2 built: Market Data Monitoring (branch `phase-2-market-monitoring`)
 
