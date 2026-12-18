@@ -1,0 +1,44 @@
+name: Refresh equity research data
+
+# Annual figures change only when a new annual report is filed, so a monthly run is enough.
+# One request to SEC EDGAR per run, with a declared User-Agent per EDGAR fair-access policy.
+on:
+  schedule:
+    - cron: "41 13 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/equity-research
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      # Exits non-zero if an accounting check FAILS, so bad data is never published.
+      - run: python -m eqres run --cik 1594805 --export ../../apps/portfolio-website/data/equity-research-run.json
+      - name: Commit refreshed data
+        working-directory: .
+        run: |
+          git config user.name "data-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/portfolio-website/data/equity-research-run.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Refresh equity research data ($(date -u +%F))"
+          git pull --rebase -q
+          git push
+          if [ "${GITHUB_REF_NAME}" = "main" ]; then gh workflow run pages.yml --ref main; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
