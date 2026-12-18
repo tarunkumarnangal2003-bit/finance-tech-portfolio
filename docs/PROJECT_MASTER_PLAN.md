@@ -108,7 +108,18 @@ exporter writes the data source and disclaimer into every file.
 - [ ] **You:** provide the correct LinkedIn URL and an updated, accurate résumé PDF
 - [ ] P1: PostgreSQL via Docker Compose; Streamlit explorer; multi-day break aging
 
-**Phase 2 — P2 Market Monitoring & Incident Analytics**
+**Phase 2 — P2 Market Monitoring & Incident Analytics** (next session starts here)
+Folder `projects/market-monitoring/`, package `mktmon`, same pattern as P1 (stdlib + sqlite, tests, CLI, JSON export).
+1. Simulated price feed for the P1 security master, with injected faults and an answer key:
+   gaps (missing bars), stale prices (unchanged N intervals), spikes (|return| > k·σ), late
+   timestamps, duplicate ticks, API errors and timeouts.
+2. Validation rules → alerts; alerts grouped into incidents (one root cause, many alerts).
+3. Incident log with a root-cause taxonomy (SOURCE_OUTAGE, STALE_FEED, BAD_TICK, CLOCK_SKEW,
+   DUPLICATE, NETWORK) and severity.
+4. SLA metrics: MTTD (fault → first alert) and MTTR (first alert → resolved), coverage %.
+5. Tests: every injected fault detected with the right root cause; no alert on clean data.
+6. Optional real-data mode: Bank of Canada Valet API (daily FX/rates), monitored for gaps.
+7. Website case study page, same 13 sections, fed by `data/market-monitoring-run.json`.
 Feed simulator plus real public data (Bank of Canada Valet API), validation rules, gap and stale-price
 detection, incident log with root-cause taxonomy, SLA metrics (MTTD, MTTR), runbook docs.
 
