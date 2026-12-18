@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "data_source": "SIMULATED",
+    "engine_version": "0.1.0",
+    "seed": 42,
+    "disclaimer": "All prices, symbols, faults and resolution times are simulated. This is a portfolio project, not a production monitoring system.",
+    "session_minutes": 390,
+    "symbols": 8
+  },
+  "headline": {
+    "bars_received": 3057,
+    "alerts": 18,
+    "incidents": 10,
+    "high_severity": 5
+  },
+  "validation": {
+    "injected_faults": 10,
+    "correctly_detected": 10,
+    "false_incidents": 0
+  },
+  "sla": {
+    "incidents": 10,
+    "mttd_minutes": 3.4,
+    "mttr_minutes": 23.3,
+    "by_root_cause": {
+      "BAD_TICK": {
+        "incidents": 2,
+        "severity": "HIGH",
+        "mttd_minutes": 1.0,
+        "mttr_minutes": 14.0
+      },
+      "DUPLICATE_DATA": {
+        "incidents": 1,
+        "severity": "LOW",
+        "mttd_minutes": 0.0,
+        "mttr_minutes": 36.0
+      },
+      "FEED_GAP": {
+        "incidents": 2,
+        "severity": "MEDIUM",
+        "mttd_minutes": 1.0,
+        "mttr_minutes": 19.5
+      },
+      "LATENCY": {
+        "incidents": 2,
+        "severity": "MEDIUM",
+        "mttd_minutes": 6.0,
+        "mttr_minutes": 24.5
+      },
+      "SOURCE_OUTAGE": {
+        "incidents": 1,
+        "severity": "HIGH",
+        "mttd_minutes": 0.0,
+        "mttr_minutes": 31.0
+      },
+      "STALE_FEED": {
+        "incidents": 2,
+        "severity": "HIGH",
+        "mttd_minutes": 9.0,
+        "mttr_minutes": 25.0
+      }
+    }
+  },
+  "reports": {
+    "incidents_by_root_cause": [
+      {
+        "root_cause": "BAD_TICK",
+        "severity": "HIGH",
+        "incidents": 2,
+        "avg_minutes_to_detect": 1.0,
+        "avg_minutes_to_resolve": 14.0
+      },
+      {
+        "root_cause": "FEED_GAP",
+        "severity": "MEDIUM",
+        "incidents": 2,
+        "avg_minutes_to_detect": 1.0,
+        "avg_minutes_to_resolve": 19.5
+      },
+      {
+        "root_cause": "LATENCY",
+        "severity": "MEDIUM",
+        "incidents": 2,
+        "avg_minutes_to_detect": 6.0,
+        "avg_minutes_to_resolve": 24.5
+      },
+      {
+        "root_cause": "STALE_FEED",
+        "severity": "HIGH",
+        "incidents": 2,
+        "avg_minutes_to_detect": 9.0,
+        "avg_minutes_to_resolve": 25.0
+      },
+      {
+        "root_cause": "DUPLICATE_DATA",
+        "severity": "LOW",
+        "incidents": 1,
+        "avg_minutes_to_detect": 0.0,
+        "avg_minutes_to_resolve": 36.0
+      },
+      {
+        "root_cause": "SOURCE_OUTAGE",
+        "severity": "HIGH",
+        "incidents": 1,
+        "avg_minutes_to_detect": 0.0,
+        "avg_minutes_to_resolve": 31.0
+      }
+    ],
+    "alerts_by_rule": [
+      {
+        "rule": "GAP",
+        "alerts": 10
+      },
+      {
+        "rule": "LATE",
+        "alerts": 2
+      },
+      {
+        "rule": "SPIKE",
+        "alerts": 2
+      },
+      {
+        "rule": "STALE",
+        "alerts": 2
+      },
+      {
+        "rule": "API_ERROR",
+        "alerts": 1
+      },
+      {
+        "rule": "DUPLICATE",
+        "alerts": 1
+      }
+    ],
+    "incident_log": [
+      {
+        "incident_id": "INC-0001",
+        "root_cause": "FEED_GAP",
+        "severity": "MEDIUM",
+        "symbols": "SIM.GOC30",
+        "start_min": 20,
+        "detected_at": 21,
+        "resolved_at": 40,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0002",
+        "root_cause": "BAD_TICK",
+        "severity": "HIGH",
+        "symbols": "SIM.ASW",
+        "start_min": 50,
+        "detected_at": 51,
+        "resolved_at": 64,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0003",
+        "root_cause": "STALE_FEED",
+        "severity": "HIGH",
+        "symbols": "SIM.PRC",
+        "start_min": 80,
+        "detected_at": 89,
+        "resolved_at": 116,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0004",
+        "root_cause": "BAD_TICK",
+        "severity": "HIGH",
+        "symbols": "SIM.GOC30",
+        "start_min": 110,
+        "detected_at": 111,
+        "resolved_at": 126,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0005",
+        "root_cause": "STALE_FEED",
+        "severity": "HIGH",
+        "symbols": "SIM.ASW",
+        "start_min": 140,
+        "detected_at": 149,
+        "resolved_at": 172,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0006",
+        "root_cause": "LATENCY",
+        "severity": "MEDIUM",
+        "symbols": "SIM.PEL",
+        "start_min": 200,
+        "detected_at": 204,
+        "resolved_at": 228,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0007",
+        "root_cause": "FEED_GAP",
+        "severity": "MEDIUM",
+        "symbols": "SIM.ASW",
+        "start_min": 230,
+        "detected_at": 231,
+        "resolved_at": 251,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0008",
+        "root_cause": "SOURCE_OUTAGE",
+        "severity": "HIGH",
+        "symbols": "SIM.ASW,SIM.GOC30,SIM.HBK,SIM.NRC,SIM.ONT34,SIM.PEL,SIM.PRC,SIM.USI31",
+        "start_min": 290,
+        "detected_at": 290,
+        "resolved_at": 321,
+        "alert_count": 9
+      },
+      {
+        "incident_id": "INC-0009",
+        "root_cause": "DUPLICATE_DATA",
+        "severity": "LOW",
+        "symbols": "SIM.USI31",
+        "start_min": 320,
+        "detected_at": 320,
+        "resolved_at": 356,
+        "alert_count": 1
+      },
+      {
+        "incident_id": "INC-0010",
+        "root_cause": "LATENCY",
+        "severity": "MEDIUM",
+        "symbols": "SIM.HBK",
+        "start_min": 350,
+        "detected_at": 358,
+        "resolved_at": 383,
+        "alert_count": 1
+      }
+    ],
+    "noisiest_symbols": [
+      {
+        "symbol": "SIM.ASW",
+        "alerts": 4
+      },
+      {
+        "symbol": "SIM.GOC30",
+        "alerts": 3
+      },
+      {
+        "symbol": "SIM.HBK",
+        "alerts": 2
+      },
+      {
+        "symbol": "SIM.PEL",
+        "alerts": 2
+      },
+      {
+        "symbol": "SIM.PRC",
+        "alerts": 2
+      },
+      {
+        "symbol": "SIM.USI31",
+        "alerts": 2
+      },
+      {
+        "symbol": "SIM.NRC",
+        "alerts": 1
+      },
+      {
+        "symbol": "SIM.ONT34",
+        "alerts": 1
+      }
+    ]
+  }
+}

@@ -108,7 +108,7 @@ exporter writes the data source and disclaimer into every file.
 - [ ] **You:** provide the correct LinkedIn URL and an updated, accurate résumé PDF
 - [ ] P1: PostgreSQL via Docker Compose; Streamlit explorer; multi-day break aging
 
-**Phase 2 — P2 Market Monitoring & Incident Analytics** (next session starts here)
+**Phase 2 — P2 Market Monitoring & Incident Analytics** ✅ built 2026-12-17 (items 1–5, 7 done; 6 real-data mode = roadmap)
 Folder `projects/market-monitoring/`, package `mktmon`, same pattern as P1 (stdlib + sqlite, tests, CLI, JSON export).
 1. Simulated price feed for the P1 security master, with injected faults and an answer key:
    gaps (missing bars), stale prices (unchanged N intervals), spikes (|return| > k·σ), late

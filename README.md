@@ -12,7 +12,7 @@ to find, explain and fix the breaks.
 | # | Project | Status | Shows |
 |---|---|---|---|
 | 1 | [Trade Operations & Reconciliation Engine](projects/capital-markets-operations/) | **Built** · 61 tests | trade lifecycle, T+1 settlement, matching, breaks, SQL reporting, audit log |
-| 2 | Market Data Monitoring & Incident Analytics | Planned | feed monitoring, data validation, incident root cause, SLA metrics |
+| 2 | [Market Data Monitoring & Incident Analytics](projects/market-monitoring/) | **Built** · 18 tests | feed monitoring, data validation, incident root cause, MTTD/MTTR |
 | 3 | Financial Data Engineering Pipeline | Planned | ETL from licensed public APIs, validation, scheduled loads |
 | 4 | Equity Research & Valuation | Planned | statements, forecasting, WACC, DCF, comparables, written thesis |
 | 5 | Pension Portfolio Analytics | Planned | allocation, attribution, drawdown, duration, liabilities |

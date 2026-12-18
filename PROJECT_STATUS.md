@@ -2,6 +2,18 @@
 
 Newest first. Each entry: what changed, what was verified, what's next.
 
+## 2026-12-17 (night) — Phase 2 built: Market Data Monitoring (branch `phase-2-market-monitoring`)
+
+- `projects/market-monitoring/` (`mktmon`): simulated 1-minute feed (8 symbols, 390 minutes) with injected
+  gaps, stale prices, bad ticks, duplicates, latency and a vendor outage; 6 detection rules; incident
+  grouping (an outage = one incident, not 8); root cause, severity, MTTD/MTTR; SQLite + audit log; CLI; JSON export.
+- **Verified:** 18 tests pass; 10/10 faults detected, 0 false incidents; stress run over **500 seeds: zero misses,
+  zero false incidents**. A genuine price jump that holds is not flagged (tested).
+- Website: case-study page `/projects/market-monitoring/`, project marked Built, new skill row. Type-checked,
+  rendered and screenshotted at 1280px and 390px.
+- CI: new Project 2 job (tests + export freshness).
+- Next: Phase 3, the Financial Data Engineering pipeline (see master plan). Résumé page/PDF without phone or address.
+
 ## 2026-12-17 (later) — Repo renamed, profile details updated
 
 - Repository renamed `finance-tech-portfolio.` → **`finance-tech-portfolio`** (approved by Tarun; still private).

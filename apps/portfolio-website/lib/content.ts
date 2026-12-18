@@ -35,11 +35,12 @@ export const projects: Project[] = [
     number: 2,
     title: "Market Data Monitoring & Incident Analytics",
     area: "capital-markets",
-    status: "planned",
+    status: "built",
     summary:
-      "Monitors market-data feeds for gaps, stale prices and API failures; logs incidents with root causes and reports detection and resolution times.",
+      "Monitors a one-minute market-data feed for gaps, stale prices, bad ticks, duplicates, latency and vendor outages; groups alerts into incidents with root causes and reports time to detect and resolve.",
     problem: "Bad or late market data silently corrupts pricing, risk and trading. Support teams must detect it before users do.",
-    stack: ["Python", "SQL", "Bank of Canada Valet API"],
+    stack: ["Python", "SQL", "pytest"],
+    href: "/projects/market-monitoring/",
   },
   {
     slug: "data-engineering",
@@ -109,6 +110,7 @@ export const skillGroups: { group: string; skills: Skill[] }[] = [
     skills: [
       { name: "Technical troubleshooting & root-cause diagnosis", level: "professional", evidence: "oxio / Cogeco, 2024–present" },
       { name: "Incident escalation & SLA-bound queues", level: "professional", evidence: "Tier-3 escalation with structured reproduction logs" },
+      { name: "Monitoring rules, incident root cause & MTTD/MTTR", level: "demonstrated", evidence: "Project 2" },
       { name: "Ticketing & CRM (Jira, Salesforce)", level: "professional", evidence: "Daily use in current and previous role" },
       { name: "Process documentation & knowledge base", level: "professional", evidence: "SOP and knowledge-base updates at Cogeco" },
       { name: "Bilingual client operations (EN/FR)", level: "professional", evidence: "Account and billing operations, Cogeco" },
