@@ -36,9 +36,9 @@ Newest first. Each entry: what changed, what was verified, what's next.
   `npm install`, `tsc` type check with real React types, and `next build` static export.
 
 **Needs Tarun**
-- [ ] Confirm LinkedIn URL `linkedin.com/in/tarun-kumar-095800259` is correct
-- [ ] Public contact email (consider a dedicated job-search address)
-- [ ] Résumé PDF for the download button
+- [x] LinkedIn URL confirmed by Tarun (2026-12-17)
+- [ ] Public contact email: Tarun delegated. Decide before publishing (dedicated job-search address preferred)
+- [ ] Résumé PDF for the download button: Tarun delegated. Next session: build a public version with no phone or home address
 - [ ] Dates for the No Frills role
 - [ ] Work through `docs/learning/01-project-1-walkthrough.md`
 
