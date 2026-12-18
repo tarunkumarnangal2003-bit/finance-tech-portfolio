@@ -33,8 +33,7 @@ export default function Page() {
             </p>
             <p className="muted">
               This portfolio applies those habits to capital markets, where the same discipline (find the break, explain
-              it, prove the fix) runs trade operations and production support. Everything here is a personal project on
-              simulated or public data. I have not worked at a bank or an investment firm.
+              it, prove the fix) runs trade operations and production support. Every project here is a personal project built on simulated or public data.
             </p>
           </div>
         </div>

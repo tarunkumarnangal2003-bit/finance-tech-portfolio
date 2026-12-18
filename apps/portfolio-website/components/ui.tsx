@@ -66,7 +66,7 @@ export function ProfileLinks({ primary = false }: { primary?: boolean }) {
   return (
     <div className="cta-row">
       {site.resumePath ? (
-        <a className={`btn${primary ? " btn-primary" : ""}`} href={site.resumePath} download>
+        <a className={`btn${primary ? " btn-primary" : ""}`} href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${site.resumePath}`} download>
           Download résumé (PDF)
         </a>
       ) : null}
