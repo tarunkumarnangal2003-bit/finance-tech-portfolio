@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  project-1-tests:
+    name: Project 1 — trade operations tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/capital-markets-operations
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      # The committed website data must match what the engine produces today.
+      - name: Website data is up to date
+        run: |
+          python -m tradeops export /tmp/run.json
+          python - <<'EOF'
+          import json
+          a = json.load(open("/tmp/run.json")); b = json.load(open("../../apps/portfolio-website/data/trade-ops-run.json"))
+          for d in (a, b): d["meta"].pop("run_id"); d.pop("audit_log")
+          assert a == b, "Re-run: python -m tradeops export ../../apps/portfolio-website/data/trade-ops-run.json"
+          EOF
+
+  website-build:
+    name: Website — type check and static build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/portfolio-website
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install
+      - run: npm run typecheck
+      - run: npm run build
