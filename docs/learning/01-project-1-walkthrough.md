@@ -10,8 +10,8 @@ Work through it in order. Each part ends with exercises, so do them before movin
 1. Install Python 3.12 from python.org (on Windows, tick *Add to PATH*) and Git from git-scm.com.
 2. Clone the repository (GitHub will ask you to sign in in the browser):
    ```bash
-   git clone https://github.com/tarunkumarnangal2003-bit/finance-tech-portfolio..git
-   cd finance-tech-portfolio.
+   git clone https://github.com/tarunkumarnangal2003-bit/finance-tech-portfolio.git
+   cd finance-tech-portfolio
    git checkout phase-1-foundation
    ```
 3. Create an isolated environment and install the project:

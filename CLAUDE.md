@@ -21,7 +21,7 @@ Read `docs/PROJECT_MASTER_PLAN.md` for the why; this file is the how.
 ## Verified background (as of 2026-12-17)
 
 - Ontario College Diploma, Business Accounting — St. Lawrence College, 2022–Apr 2024
-- Canadian Securities Course: Exam 1 passed, Exam 2 in progress. Conduct & Practices Handbook: studying
+- Canadian Securities Course (CSC): completed. Conduct & Practices Handbook (CPH): completed (confirmed by Tarun 2026-12-17)
 - Cisco Networking Fundamentals
 - Technical Support & Application Escalation Specialist — oxio (Cogeco), Oct 2025–present
 - Bilingual Client Operations & Account Specialist — Cogeco Connexion, Jul 2024–Oct 2025

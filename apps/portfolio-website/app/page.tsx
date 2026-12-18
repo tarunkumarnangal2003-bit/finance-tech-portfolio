@@ -20,7 +20,7 @@ export default function Home() {
           <h1>Where capital-markets workflows meet the systems that run them.</h1>
           <p className="lede">
             I&apos;m Tarun Kumar, based in Toronto. I work in technical support and escalation, I studied business accounting
-            and I&apos;m working through the Canadian Securities Course. This site documents tested projects that apply those skills
+            and I&apos;ve completed the Canadian Securities Course and the Conduct &amp; Practices Handbook. This site documents tested projects that apply those skills
             to trade operations, market data and financial analysis.
           </p>
           <ProfileLinks primary />

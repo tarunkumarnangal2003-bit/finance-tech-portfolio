@@ -13,8 +13,8 @@ const timeline = [
 
 const education = [
   { what: "Ontario College Diploma, Business Accounting", where: "St. Lawrence College", when: "2022 – 2024" },
-  { what: "Canadian Securities Course (CSC)", where: "CSI", when: "Exam 1 passed · Exam 2 in progress" },
-  { what: "Conduct & Practices Handbook (CPH)", where: "CSI", when: "Studying" },
+  { what: "Canadian Securities Course (CSC)", where: "CSI", when: "Completed" },
+  { what: "Conduct & Practices Handbook (CPH)", where: "CSI", when: "Completed" },
   { what: "Networking Fundamentals", where: "Cisco", when: "Completed" },
 ];
 
@@ -28,8 +28,8 @@ export default function Page() {
           <div className="prose">
             <p className="lede">
               My day-to-day work is technical support and escalation: finding the root cause, documenting it precisely and
-              getting it fixed under time pressure. I trained in business accounting, I&apos;m working through the Canadian
-              Securities Course, and I follow markets closely.
+              getting it fixed under time pressure. I trained in business accounting, completed the Canadian Securities Course and
+              the Conduct &amp; Practices Handbook, and I follow markets closely.
             </p>
             <p className="muted">
               This portfolio applies those habits to capital markets, where the same discipline (find the break, explain

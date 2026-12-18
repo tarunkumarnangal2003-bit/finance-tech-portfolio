@@ -25,8 +25,8 @@ more slowly.
 | 9–15. Quant / PE / IB | Long-term | rigorous research, formal maths, credentials | P5, P3 (later) |
 
 Honest gaps a reviewer will notice, and the plan for each:
-- **No university degree.** Many analyst postings ask for one. The projects plus continued
-  securities education (complete the CSC, then CPH or CIM) are the counterweight.
+- **No university degree.** Many analyst postings ask for one. The projects plus completed securities education
+  (CSC and CPH), with CIM or CFA Level I as a possible next step, are the counterweight.
 - **No capital-markets employment yet.** Every project is labelled simulated or educational. Your
   real professional evidence is incident handling, escalation, client operations and documentation.
 - **Quant roles** usually require graduate-level maths. Treat P5 as evidence of rigour and good
@@ -44,9 +44,8 @@ One repository, `finance-tech-portfolio`, holds the website and all six projects
   README, so any one can be split into its own repository later without rewriting.
 - Revisit if a project needs separate access control, release cadence or a large dataset history.
 
-**Repository name:** the current name ends with a stray period (`finance-tech-portfolio.`).
-Recommendation: rename it to `finance-tech-portfolio` before it goes public. Renaming is your
-account action and needs your approval. GitHub redirects the old URL.
+**Repository name:** renamed from `finance-tech-portfolio.` to `finance-tech-portfolio` on 2026-12-17
+(approved by Tarun). GitHub redirects the old URL.
 
 ### 2.2 Changes to the proposed folder structure
 

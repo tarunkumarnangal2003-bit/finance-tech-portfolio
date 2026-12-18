@@ -119,7 +119,7 @@ export const skillGroups: { group: string; skills: Skill[] }[] = [
     skills: [
       { name: "Trade lifecycle, matching & settlement", level: "demonstrated", evidence: "Project 1" },
       { name: "Bond accrued interest & day counts", level: "demonstrated", evidence: "Project 1, tested by hand calculation" },
-      { name: "Securities regulation & products (CSC)", level: "learning", evidence: "CSC Exam 1 passed; Exam 2 in progress" },
+      { name: "Securities products & regulation", level: "proficient", evidence: "Canadian Securities Course and Conduct & Practices Handbook, completed" },
       { name: "Derivatives & fixed-income valuation", level: "learning", evidence: "Planned: Projects 4–6" },
     ],
   },

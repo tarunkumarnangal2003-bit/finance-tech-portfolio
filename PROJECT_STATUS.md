@@ -2,6 +2,14 @@
 
 Newest first. Each entry: what changed, what was verified, what's next.
 
+## 2026-12-17 (later) — Repo renamed, profile details updated
+
+- Repository renamed `finance-tech-portfolio.` → **`finance-tech-portfolio`** (approved by Tarun; still private).
+- Tarun confirmed **CSC and CPH are both completed**. Site, skills and CLAUDE.md updated.
+- LinkedIn: Tarun sent a feed URL (`/feed/foryou/`), which is not a profile. Used the profile URL from his
+  earlier job-search profile, `linkedin.com/in/tarun-kumar-095800259`. **Tarun to confirm it opens his profile.**
+- Project 1 run on his behalf; output shared in chat.
+
 ## 2026-12-17 — Phase 0 complete, Phase 1 foundation built (branch `phase-1-foundation`)
 
 **Audit**
@@ -28,11 +36,10 @@ Newest first. Each entry: what changed, what was verified, what's next.
   `npm install`, `tsc` type check with real React types, and `next build` static export.
 
 **Needs Tarun**
-- [ ] Correct LinkedIn profile URL → `apps/portfolio-website/site.config.ts`
+- [ ] Confirm LinkedIn URL `linkedin.com/in/tarun-kumar-095800259` is correct
 - [ ] Public contact email (consider a dedicated job-search address)
-- [ ] Updated résumé PDF with accurate CSC/CPH status
+- [ ] Résumé PDF for the download button
 - [ ] Dates for the No Frills role
-- [ ] Approve renaming the repo to `finance-tech-portfolio` (no trailing period)
 - [ ] Work through `docs/learning/01-project-1-walkthrough.md`
 
 **Next**
