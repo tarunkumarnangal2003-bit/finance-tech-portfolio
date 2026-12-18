@@ -24,8 +24,8 @@ Newest first. Each entry: what changed, what was verified, what's next.
 - `pytest`: 61 passed. Export: 76/76 injected breaks found, 0 false positives, 16/16 data issues caught.
 - Website: all pages server-rendered with React 19, type-checked with TypeScript strict mode,
   screenshotted at 1280px and 390px in both themes, no broken internal links, no mobile overflow.
-- **Not yet verified:** `next build` itself. This environment cannot download npm packages. The CI
-  workflow runs `npm install && npm run typecheck && npm run build` on GitHub. Check the first run.
+- GitHub Actions CI run 50204875817: **both jobs green**. pytest, website data freshness check,
+  `npm install`, `tsc` type check with real React types, and `next build` static export.
 
 **Needs Tarun**
 - [ ] Correct LinkedIn profile URL → `apps/portfolio-website/site.config.ts`
@@ -36,6 +36,5 @@ Newest first. Each entry: what changed, what was verified, what's next.
 - [ ] Work through `docs/learning/01-project-1-walkthrough.md`
 
 **Next**
-- Check the first CI run on GitHub; fix anything `next build` reports.
 - Phase 1 remainder: PostgreSQL via Docker Compose, multi-day break aging, Streamlit explorer.
 - Then Phase 2: Market Data Monitoring & Incident Analytics.
