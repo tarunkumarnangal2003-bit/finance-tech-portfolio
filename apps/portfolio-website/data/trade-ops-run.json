@@ -1,0 +1,1023 @@
+{
+  "meta": {
+    "data_source": "SIMULATED",
+    "disclaimer": "All trades, counterparties, securities and prices are simulated. This is a portfolio project, not a production system of any institution.",
+    "engine_version": "0.1.0",
+    "as_of": "2026-12-15",
+    "seed": 42,
+    "n_trades_booked": 400,
+    "run_id": "RUN-2026-12-15-0661460d",
+    "simulated_settlement_fail_rate": 0.04
+  },
+  "headline": {
+    "trades": 400,
+    "confirmations": 392,
+    "items_reconciled": 408,
+    "matched": 316,
+    "breaks": 92,
+    "high_severity_breaks": 16,
+    "dq_issues": 16,
+    "quarantined_trades": 16,
+    "secondary_matches": 12
+  },
+  "validation": {
+    "injected_breaks": 76,
+    "correctly_identified": 76,
+    "false_positives": 0,
+    "injected_dq_issues": 16,
+    "dq_issues_caught": 16
+  },
+  "reports": {
+    "match_rate": [
+      {
+        "asset_class": "DERIVATIVE",
+        "items": 81,
+        "matched": 59,
+        "match_rate_pct": 72.8
+      },
+      {
+        "asset_class": "EQUITY",
+        "items": 195,
+        "matched": 152,
+        "match_rate_pct": 77.9
+      },
+      {
+        "asset_class": "FIXED_INCOME",
+        "items": 132,
+        "matched": 105,
+        "match_rate_pct": 79.5
+      }
+    ],
+    "breaks_by_category": [
+      {
+        "category": "BLOCKED_BY_DATA_QUALITY",
+        "breaks": 16,
+        "high_severity": 4
+      },
+      {
+        "category": "MISSING_AT_COUNTERPARTY",
+        "breaks": 16,
+        "high_severity": 0
+      },
+      {
+        "category": "PRICE_MISMATCH",
+        "breaks": 12,
+        "high_severity": 3
+      },
+      {
+        "category": "QUANTITY_MISMATCH",
+        "breaks": 12,
+        "high_severity": 1
+      },
+      {
+        "category": "ACCOUNT_MISMATCH",
+        "breaks": 8,
+        "high_severity": 1
+      },
+      {
+        "category": "AMOUNT_MISMATCH",
+        "breaks": 8,
+        "high_severity": 1
+      },
+      {
+        "category": "SETTLE_DATE_MISMATCH",
+        "breaks": 8,
+        "high_severity": 1
+      },
+      {
+        "category": "DUPLICATE_CONFIRMATION",
+        "breaks": 4,
+        "high_severity": 1
+      },
+      {
+        "category": "MISSING_INTERNAL",
+        "breaks": 4,
+        "high_severity": 0
+      },
+      {
+        "category": "SIDE_MISMATCH",
+        "breaks": 4,
+        "high_severity": 4
+      }
+    ],
+    "breaks_by_counterparty": [
+      {
+        "counterparty": "DEALER-D",
+        "breaks": 26
+      },
+      {
+        "counterparty": "BROKER-C",
+        "breaks": 23
+      },
+      {
+        "counterparty": "BROKER-B",
+        "breaks": 22
+      },
+      {
+        "counterparty": "BROKER-A",
+        "breaks": 21
+      }
+    ],
+    "break_aging": [
+      {
+        "age_business_days": 0,
+        "breaks": 31
+      },
+      {
+        "age_business_days": 1,
+        "breaks": 22
+      },
+      {
+        "age_business_days": 2,
+        "breaks": 24
+      },
+      {
+        "age_business_days": 3,
+        "breaks": 15
+      }
+    ],
+    "settlement_summary": [
+      {
+        "status": "FAILED",
+        "trades": 60
+      },
+      {
+        "status": "PENDING",
+        "trades": 99
+      },
+      {
+        "status": "SETTLED",
+        "trades": 225
+      }
+    ],
+    "settlement_fails": [
+      {
+        "trade_id": "T000117",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 1044650,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000260",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 1039910.96,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000378",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 1034144.44,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000279",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 595225,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000386",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 493105.48,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000155",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 249510.1,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000271",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 135980,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000157",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 124530,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000201",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 105645,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000356",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 95141.04,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000056",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 50380,
+        "fail_reason": "Insufficient cash in settlement account"
+      },
+      {
+        "trade_id": "T000213",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 33025,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000355",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 27735,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000338",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 23739,
+        "fail_reason": "Counterparty failed to deliver securities"
+      },
+      {
+        "trade_id": "T000008",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 17209,
+        "fail_reason": "Counterparty failed to deliver securities"
+      },
+      {
+        "trade_id": "T000253",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "USD",
+        "net_amount": 14600,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000083",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-11",
+        "days_overdue": 2,
+        "currency": "CAD",
+        "net_amount": 9375,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000209",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 5111139.73,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000166",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 4917687.67,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000079",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 1043297.95,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000013",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 990717.53,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000214",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 986750,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000137",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 887050,
+        "fail_reason": "Counterparty failed to deliver securities"
+      },
+      {
+        "trade_id": "T000256",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 522953.77,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000131",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 270200,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000349",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 132900,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000399",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 122585,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000302",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 101793.75,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000284",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 98685,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000352",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 98540.79,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000102",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 30635,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000304",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 25996,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000339",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 18265,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000218",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 16000,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000398",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 12300,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000220",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "CAD",
+        "net_amount": 9150,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000278",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 4480,
+        "fail_reason": "Counterparty failed to deliver securities"
+      },
+      {
+        "trade_id": "T000246",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 2596,
+        "fail_reason": "Insufficient cash in settlement account"
+      },
+      {
+        "trade_id": "T000289",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-14",
+        "days_overdue": 1,
+        "currency": "USD",
+        "net_amount": 1240,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000144",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 1020276.58,
+        "fail_reason": "Standing settlement instruction mismatch at custodian"
+      },
+      {
+        "trade_id": "T000119",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 995830,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000028",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 658250,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000150",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 577850,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000325",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 266000,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000094",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 252812.5,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000055",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 243384.14,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000265",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 218760,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000153",
+        "asset_class": "FIXED_INCOME",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 103053.03,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000081",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 95290,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000095",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 55825,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000181",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 50370,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000189",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 47735,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000257",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 32752,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000092",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 32125,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000057",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 30708,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000236",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 24315,
+        "fail_reason": "Counterparty failed to deliver securities"
+      },
+      {
+        "trade_id": "T000239",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 21800,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000396",
+        "asset_class": "EQUITY",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 12344,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000179",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "CAD",
+        "net_amount": 5780,
+        "fail_reason": "Trade not matched with counterparty"
+      },
+      {
+        "trade_id": "T000359",
+        "asset_class": "DERIVATIVE",
+        "settle_date": "2026-12-15",
+        "days_overdue": 0,
+        "currency": "USD",
+        "net_amount": 3400,
+        "fail_reason": "Trade not matched with counterparty"
+      }
+    ],
+    "dq_summary": [
+      {
+        "rule": "INVALID_ISIN",
+        "issues": 4
+      },
+      {
+        "rule": "NON_POSITIVE_QUANTITY",
+        "issues": 4
+      },
+      {
+        "rule": "SETTLE_BEFORE_TRADE",
+        "issues": 4
+      },
+      {
+        "rule": "UNKNOWN_CURRENCY",
+        "issues": 4
+      }
+    ],
+    "high_severity_breaks": [
+      {
+        "category": "BLOCKED_BY_DATA_QUALITY",
+        "trade_id": "T000065",
+        "confirm_id": "C000065",
+        "counterparty": "BROKER-A",
+        "currency": "USD",
+        "net_amount": 5048405.56,
+        "amount_difference": 0,
+        "mismatched_fields": ""
+      },
+      {
+        "category": "ACCOUNT_MISMATCH",
+        "trade_id": "T000299",
+        "confirm_id": "C000299",
+        "counterparty": "BROKER-A",
+        "currency": "CAD",
+        "net_amount": 4921813.01,
+        "amount_difference": 0,
+        "mismatched_fields": "account"
+      },
+      {
+        "category": "PRICE_MISMATCH",
+        "trade_id": "T000166",
+        "confirm_id": "C000166",
+        "counterparty": "BROKER-C",
+        "currency": "CAD",
+        "net_amount": 4917687.67,
+        "amount_difference": 49120,
+        "mismatched_fields": "price,net_amount"
+      },
+      {
+        "category": "BLOCKED_BY_DATA_QUALITY",
+        "trade_id": "T000365",
+        "confirm_id": "C000365",
+        "counterparty": "BROKER-B",
+        "currency": "CAD",
+        "net_amount": 4824728.08,
+        "amount_difference": 0,
+        "mismatched_fields": ""
+      },
+      {
+        "category": "PRICE_MISMATCH",
+        "trade_id": "T000224",
+        "confirm_id": "C000224",
+        "counterparty": "BROKER-A",
+        "currency": "USD",
+        "net_amount": 4815844.44,
+        "amount_difference": 47525,
+        "mismatched_fields": "price,net_amount"
+      },
+      {
+        "category": "BLOCKED_BY_DATA_QUALITY",
+        "trade_id": "T000336",
+        "confirm_id": "C000336",
+        "counterparty": "DEALER-D",
+        "currency": "CAD",
+        "net_amount": 1047896.58,
+        "amount_difference": 0,
+        "mismatched_fields": ""
+      },
+      {
+        "category": "AMOUNT_MISMATCH",
+        "trade_id": "T000079",
+        "confirm_id": "C000079",
+        "counterparty": "DEALER-D",
+        "currency": "CAD",
+        "net_amount": 1043297.95,
+        "amount_difference": -2035.39,
+        "mismatched_fields": "net_amount"
+      },
+      {
+        "category": "SETTLE_DATE_MISMATCH",
+        "trade_id": "T000260",
+        "confirm_id": "C000260",
+        "counterparty": "BROKER-C",
+        "currency": "CAD",
+        "net_amount": 1039910.96,
+        "amount_difference": 0,
+        "mismatched_fields": "settle_date"
+      },
+      {
+        "category": "QUANTITY_MISMATCH",
+        "trade_id": "T000378",
+        "confirm_id": "C000378",
+        "counterparty": "BROKER-C",
+        "currency": "USD",
+        "net_amount": 1034144.44,
+        "amount_difference": 1022200,
+        "mismatched_fields": "quantity,net_amount"
+      },
+      {
+        "category": "DUPLICATE_CONFIRMATION",
+        "trade_id": "T000395",
+        "confirm_id": "C000395D",
+        "counterparty": "BROKER-A",
+        "currency": "CAD",
+        "net_amount": 1005530.41,
+        "amount_difference": 0,
+        "mismatched_fields": ""
+      },
+      {
+        "category": "BLOCKED_BY_DATA_QUALITY",
+        "trade_id": "T000068",
+        "confirm_id": "C000068",
+        "counterparty": "BROKER-B",
+        "currency": "CAD",
+        "net_amount": 1000787.95,
+        "amount_difference": 0,
+        "mismatched_fields": ""
+      },
+      {
+        "category": "PRICE_MISMATCH",
+        "trade_id": "T000119",
+        "confirm_id": "C000119",
+        "counterparty": "BROKER-B",
+        "currency": "USD",
+        "net_amount": 995830,
+        "amount_difference": 9833,
+        "mismatched_fields": "price,net_amount"
+      },
+      {
+        "category": "SIDE_MISMATCH",
+        "trade_id": "T000094",
+        "confirm_id": "C000094",
+        "counterparty": "BROKER-C",
+        "currency": "USD",
+        "net_amount": 252812.5,
+        "amount_difference": 0,
+        "mismatched_fields": "side"
+      },
+      {
+        "category": "SIDE_MISMATCH",
+        "trade_id": "T000389",
+        "confirm_id": "C000389",
+        "counterparty": "BROKER-B",
+        "currency": "CAD",
+        "net_amount": 62720,
+        "amount_difference": 0,
+        "mismatched_fields": "side"
+      },
+      {
+        "category": "SIDE_MISMATCH",
+        "trade_id": "T000102",
+        "confirm_id": "C000102",
+        "counterparty": "BROKER-B",
+        "currency": "USD",
+        "net_amount": 30635,
+        "amount_difference": 0,
+        "mismatched_fields": "side"
+      },
+      {
+        "category": "SIDE_MISMATCH",
+        "trade_id": "T000253",
+        "confirm_id": "C000253",
+        "counterparty": "DEALER-D",
+        "currency": "USD",
+        "net_amount": 14600,
+        "amount_difference": 0,
+        "mismatched_fields": "side"
+      }
+    ]
+  },
+  "breaks_by_asset_class": {
+    "DERIVATIVE": 22,
+    "FIXED_INCOME": 27,
+    "EQUITY": 43
+  },
+  "example_breaks": [
+    {
+      "category": "ACCOUNT_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000299",
+      "confirm_id": "C000299",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-A",
+      "currency": "CAD",
+      "net_amount": 4921813.01,
+      "amount_difference": 0.0,
+      "fields": [
+        "account"
+      ]
+    },
+    {
+      "category": "PRICE_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000166",
+      "confirm_id": "C000166",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-C",
+      "currency": "CAD",
+      "net_amount": 4917687.67,
+      "amount_difference": 49120.0,
+      "fields": [
+        "price",
+        "net_amount"
+      ]
+    },
+    {
+      "category": "PRICE_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000224",
+      "confirm_id": "C000224",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-A",
+      "currency": "USD",
+      "net_amount": 4815844.44,
+      "amount_difference": 47525.0,
+      "fields": [
+        "price",
+        "net_amount"
+      ]
+    },
+    {
+      "category": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000079",
+      "confirm_id": "C000079",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "DEALER-D",
+      "currency": "CAD",
+      "net_amount": 1043297.95,
+      "amount_difference": -2035.39,
+      "fields": [
+        "net_amount"
+      ]
+    },
+    {
+      "category": "SETTLE_DATE_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000260",
+      "confirm_id": "C000260",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-C",
+      "currency": "CAD",
+      "net_amount": 1039910.96,
+      "amount_difference": 0.0,
+      "fields": [
+        "settle_date"
+      ]
+    },
+    {
+      "category": "QUANTITY_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000378",
+      "confirm_id": "C000378",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-C",
+      "currency": "USD",
+      "net_amount": 1034144.44,
+      "amount_difference": 1022200.0,
+      "fields": [
+        "quantity",
+        "net_amount"
+      ]
+    },
+    {
+      "category": "DUPLICATE_CONFIRMATION",
+      "severity": "HIGH",
+      "trade_id": "T000395",
+      "confirm_id": "C000395D",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-A",
+      "currency": "CAD",
+      "net_amount": 1005530.41,
+      "amount_difference": 0.0,
+      "fields": []
+    },
+    {
+      "category": "PRICE_MISMATCH",
+      "severity": "HIGH",
+      "trade_id": "T000119",
+      "confirm_id": "C000119",
+      "asset_class": "FIXED_INCOME",
+      "counterparty": "BROKER-B",
+      "currency": "USD",
+      "net_amount": 995830.0,
+      "amount_difference": 9833.0,
+      "fields": [
+        "price",
+        "net_amount"
+      ]
+    }
+  ],
+  "audit_log": [
+    {
+      "event": "RUN_STARTED",
+      "detail": "as_of=2026-12-15"
+    },
+    {
+      "event": "DATA_LOADED",
+      "detail": "trades=400 confirmations=392 custody=285"
+    },
+    {
+      "event": "DQ_CHECKED",
+      "detail": "issues=16 quarantined_trades=16"
+    },
+    {
+      "event": "MATCHING_COMPLETED",
+      "detail": "items=408 breaks=92"
+    },
+    {
+      "event": "SETTLEMENT_CHECKED",
+      "detail": "trades=384 fails=60"
+    },
+    {
+      "event": "RUN_COMPLETED",
+      "detail": "ok"
+    }
+  ]
+}
