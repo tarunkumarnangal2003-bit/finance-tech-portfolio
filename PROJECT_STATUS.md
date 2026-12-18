@@ -2,6 +2,14 @@
 
 Newest first. Each entry: what changed, what was verified, what's next.
 
+## 2026-12-17 (late) — Publication approved by Tarun
+
+- Pre-publication checks passed (full-history scan: no keys, phone or address; claims reviewed).
+- `main` now contains Phases 1–2 + résumé. GitHub Pages deploy workflow added (`.github/workflows/pages.yml`).
+- Repo → public: **waiting on GitHub's emailed verification code** (Tarun enters it in the browser).
+- Then: Settings → Pages → Source = GitHub Actions, and re-run "Deploy website to GitHub Pages".
+  Live URL will be https://tarunkumarnangal2003-bit.github.io/finance-tech-portfolio/
+
 ## 2026-12-17 (night) — Phase 2 built: Market Data Monitoring (branch `phase-2-market-monitoring`)
 
 - `projects/market-monitoring/` (`mktmon`): simulated 1-minute feed (8 symbols, 390 minutes) with injected
