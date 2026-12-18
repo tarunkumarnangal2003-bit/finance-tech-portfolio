@@ -1,0 +1,24 @@
+[project]
+name = "tradeops"
+version = "0.1.0"
+description = "Simulated capital markets trade operations and reconciliation engine (portfolio project)"
+readme = "README.md"
+requires-python = ">=3.10"
+# The engine itself uses only the Python standard library (sqlite3, dataclasses).
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+tradeops = "tradeops.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
