@@ -108,3 +108,9 @@ def test_fetch_retries_then_succeeds():
 def test_fetch_rejects_wrong_structure():
     with pytest.raises(source.SourceError):
         source.fetch(1, retries=2, opener=lambda r, timeout: io.BytesIO(b'{"x":1}'), sleep=lambda s: None)
+
+
+def test_fetch_handles_gzip():
+    import gzip
+    body = gzip.compress(json.dumps(company()).encode())
+    assert source.fetch(1, opener=lambda r, timeout: io.BytesIO(body))["entityName"] == "Example Corp"
